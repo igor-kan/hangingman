@@ -1,0 +1,38 @@
+---
+title: "Coming soon"
+subtitle: "Philosophy, paradoxes, and thought experiments"
+description: "Hanging Man explores philosophy from ancient paradoxes to modern debates in ethics, logic, and mind, inviting readers to tackle perplexing questions, classic puzzles, and thought experiments. It is wr"
+author: "Igor Kan"
+date: "2025-08-06"
+categories: ["Hanging Man"]
+format:
+  html:
+    toc: true
+    toc-depth: 3
+---
+
+::: {.callout-note}
+## Coming soon
+
+**Hanging Man** is preparing its first issues. This page will be updated as posts are published on the [Substack publication](https://hangingman.substack.com).
+:::
+
+## About Hanging Man
+
+Hanging Man explores philosophy from ancient paradoxes to modern debates in ethics, logic, and mind, inviting readers to tackle perplexing questions, classic puzzles, and thought experiments. It is written for both newcomers and seasoned thinkers.
+
+## Planned themes
+
+- Classical paradoxes
+- Ethics
+- Logic & reasoning
+- Philosophy of mind
+- Thought experiments
+
+## Original post
+
+The original Substack placeholder reads: *"Coming soon"*.
+
+## Revision history
+
+- v1.0.0 - 2025-08-06

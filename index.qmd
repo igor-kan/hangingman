@@ -1,0 +1,35 @@
+---
+title: "Hanging Man"
+subtitle: "Philosophy, paradoxes, and thought experiments"
+page-layout: full
+listing:
+  contents: "posts/*/index.qmd"
+  sort: "date desc"
+  type: default
+  categories: true
+  sort-ui: [date, title]
+  filter-ui: true
+  fields: [date, title, categories]
+---
+
+::: {.hero-banner}
+# Hanging Man
+### Philosophy, paradoxes, and thought experiments
+:::
+
+::: {.callout-note}
+## About this archive
+This site mirrors the Substack publication [Hanging Man](https://hangingman.substack.com) and publishes each post in Quarto format, preserving the original essay and adding expanded material—code, equations, tables, and worked examples—that did not fit the newsletter format.
+:::
+
+## About
+
+Hanging Man explores philosophy from ancient paradoxes to modern debates in ethics, logic, and mind, inviting readers to tackle perplexing questions, classic puzzles, and thought experiments. It is written for both newcomers and seasoned thinkers.
+
+## What you will find
+
+- Classical paradoxes
+- Ethics
+- Logic & reasoning
+- Philosophy of mind
+- Thought experiments
